@@ -4,6 +4,18 @@
 <p align="center">Windows 本地工作台 · 连接自己的 AI 助手 · 作者逐阶段确认</p>
 <p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.63/PaperKit-Setup.exe"><strong>下载 PaperKit 0.3.63</strong></a> · <a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.63/PaperKit-Setup.exe.sha256.txt">SHA-256</a> · <a href="#13个阶段如何推进一篇论文">了解13个阶段</a> · <a href="GETTING_STARTED.md">首次使用</a> · <a href="FAQ.md">常见问题</a> · <a href="https://github.com/WangJ226/PaperKit/issues">反馈问题</a></p>
 
+## 第一次试用，先看一页主线
+
+手头有一张结果表、两组对照数据和几篇参考文献？用一份项目副本走到 **Stage 03**，看看你和 AI 能否用一页纸回答三个问题。
+
+1. **你发现了什么？** 哪两组之间的差异最值得读者知道？
+2. **证据在哪里？** 哪张图、哪一列数据能支撑这句话？
+3. **结论能说多远？** 哪个条件一变，原来的判断就需要调整？
+
+[复制第一条对话提示词](GETTING_STARTED.md#4-从项目副本开始) · [查看一页主线示例](GETTING_STARTED.md#一页主线示例)
+
+**公开下载为 0.3.63。** [0.3.65 本地验证进展](CHANGELOG.md#本地验证进展)涉及送审、退回修改和 AI 会话接续，尚未发布安装包。
+
 ## 已有研究材料，怎样推进成一篇论文？
 
 数据和结果已经有了，论文主线却还没理顺。参考文献读过不少，写作时仍然难以把图表、引用和结论连起来。PaperKit 面向这段从“研究材料”到“论文初稿”的过程。
