@@ -2,7 +2,7 @@
 
 <p align="center"><strong>把已有的数据、结果和文献，逐步组织成可以审阅、修改的论文初稿。</strong></p>
 <p align="center">Windows 本地工作台 · 连接自己的 AI 助手 · 作者逐阶段确认</p>
-<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.66/PaperKit-Setup.exe"><strong>下载 PaperKit 0.3.66</strong></a> · <a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.66/PaperKit-Setup.exe.sha256.txt">SHA-256</a> · <a href="#13个阶段如何推进一篇论文">了解13个阶段</a> · <a href="GETTING_STARTED.md">首次使用</a> · <a href="FAQ.md">常见问题</a> · <a href="https://github.com/WangJ226/PaperKit/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.68/PaperKit-Setup.exe"><strong>下载 PaperKit 0.3.68</strong></a> · <a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.68/PaperKit-Setup.exe.sha256.txt">SHA-256</a> · <a href="#13个阶段如何推进一篇论文">了解13个阶段</a> · <a href="GETTING_STARTED.md">首次使用</a> · <a href="FAQ.md">常见问题</a> · <a href="https://github.com/WangJ226/PaperKit/issues">反馈问题</a></p>
 
 ## 第一次试用，先看一页主线
 
@@ -14,7 +14,9 @@
 
 [复制第一条对话提示词](GETTING_STARTED.md#4-从项目副本开始) · [查看一页主线示例](GETTING_STARTED.md#一页主线示例)
 
-**新版 0.3.66**　先在 AI 会话看成果，再到工作台批准或退回。只需中文稿，可以在 Stage 08 读完整份 Word 后结束。
+**0.3.68 · 这轮到底改了哪几句？** 已有英文 Word 稿也能单独精修。底稿里已有红字时，打开“仅本轮标红”看新增改动，用修订稿核对删减，再决定接受哪些修改。见[英文稿操作示例](GETTING_STARTED.md#english-polish)。
+
+写中文稿时，先在 AI 会话看成果，再到工作台批准或退回。只需中文稿，可以在 Stage 08 读完整份 Word 后结束。
 
 ## 已有研究材料，怎样推进成一篇论文？
 
@@ -178,9 +180,9 @@ PaperKit 把材料、图表、稿件和审阅记录保存在同一项目中。�
 - Word相关功能需要兼容的 Microsoft Word。图表、格式和稿件内容由作者审阅。
 - 当前安装包尚未完成 Authenticode 代码签名。请核对下载来源及同版 SHA-256，保留系统安全防护。
 
-## Windows 版 0.3.66
+## Windows 版 0.3.68
 
-本版内置 Kit 0.35.0-rc.2，接口 3。新项目从 Stage 00 开始。旧项目请先备份，预览后确认接续范围。详见[首次使用指南](GETTING_STARTED.md)。
+本版内置 Kit 0.37.0-rc.3，接口 3。新项目从 Stage 00 开始。旧项目请先备份，预览后确认接续范围。详见[首次使用指南](GETTING_STARTED.md)。
 
 PaperKit 正处于早期持续开发阶段。不同电脑、三个AI客户端以及复杂论文的完整使用反馈正在收集。完整流程介绍与具体项目验收结果分别记录。欢迎带着真实材料参与体验，帮助我们验证适用范围与使用体验。
 
