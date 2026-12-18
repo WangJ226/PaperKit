@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-label="英文稿精修示意，保留相同轴压比下的比较条件和 10% 的差值"><title>英文稿精修示意，保留相同轴压比下的比较条件和 10% 的差值</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><rect width="1200" height="324" rx="22" fill="#edf4ff"/>
+<g transform="translate(21 20)">
+<rect width="1158" height="284" rx="13" fill="white"/>
+<path stroke="#dce6f5" stroke-width="2" d="M38 142H1120"/>
+<path d="M195 28V114M195 170V256" stroke="#dae3ec" stroke-width="2"/>
+<text x="38" y="63" fill="#354d6f" font-size="26" font-weight="bold">改前</text>
+<text x="38" y="101" fill="#536d8b" font-size="21">原稿节选</text>
+<text x="38" y="204" fill="#144da8" font-size="26" font-weight="bold">改后</text>
+<text x="38" y="242" fill="#b51f3e" font-size="21">本轮标红</text>
+<g font-family="Georgia,Times New Roman,serif" font-size="32">
+<text fill="#344a67" x="233" y="62">At an axial load ratio of 0.4, it can be seen that the peak force</text>
+<text fill="#344a67" x="233" y="107">of group A was higher than that of group B by 10%.</text>
+<text fill="#be1c38" x="233" y="203">At an axial load ratio of 0.4, the peak force in group A was</text>
+<text fill="#be1c38" x="233" y="248">10% higher than in group B.</text></g></g></g></svg>

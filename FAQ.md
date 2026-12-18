@@ -1,5 +1,7 @@
 # 常见问题
 
+[返回首页](README.md)　·　[图文使用说明](GETTING_STARTED.md)　·　[逐阶段审阅](STAGES.md)
+
 ### 英文稿本来就有红字，这次改了哪些地方？
 
 优先查看“仅本轮标红”副本。清稿保留原有格式，删除内容请看修订痕迹。请核对 [Word 验收方法](GETTING_STARTED.md#english-polish)。

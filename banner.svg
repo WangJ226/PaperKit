@@ -1,13 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="PaperKit 从研究材料到论文初稿">
-<rect width="1200" height="520" rx="24" fill="#101d36"/><circle cx="1110" cy="70" r="220" fill="#173960"/><circle cx="1050" cy="90" r="150" fill="#214d77"/>
-<g font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
-<rect x="56" y="46" width="40" height="46" rx="8" fill="#dbe9ff"/><path d="M67 59h17M67 68h17M67 77h10" stroke="#215bc4" stroke-width="3" stroke-linecap="round"/><text x="112" y="81" font-size="32" font-weight="700" fill="#fff">PaperKit</text>
-<text x="56" y="177" font-size="52" font-weight="700" fill="#fff">从研究材料，到论文初稿。</text>
-<text x="59" y="227" font-size="23" fill="#c3d2eb">配合自己的 AI 助手，让主线、图表与引用按阶段落地。</text>
-<text x="59" y="274" font-size="17" fill="#94afda">WINDOWS · LOCAL MCP · AUTHOR-REVIEWED</text>
-<g transform="translate(56 323)">
-<rect width="252" height="125" rx="14" fill="#20324e"/><text x="22" y="34" font-size="14" fill="#8db9ff">01 / MATERIALS</text><text x="22" y="72" font-size="26" fill="#fff" font-weight="600">已有研究材料</text><text x="22" y="101" font-size="16" fill="#b7c8e0">数据 · 结果 · 参考文献</text>
-<rect x="277" width="252" height="125" rx="14" fill="#20324e"/><text x="299" y="34" font-size="14" fill="#8db9ff">02 / DISCUSSION</text><text x="299" y="72" font-size="26" fill="#fff" font-weight="600">讨论论文主线</text><text x="299" y="101" font-size="16" fill="#b7c8e0">证据 · 图表 · 引用安排</text>
-<rect x="554" width="252" height="125" rx="14" fill="#20324e"/><text x="576" y="34" font-size="14" fill="#8db9ff">03 / WORKFLOW</text><text x="576" y="72" font-size="26" fill="#fff" font-weight="600">按阶段推进</text><text x="576" y="101" font-size="16" fill="#b7c8e0">本地成果 · 作者确认</text>
-<rect x="831" width="252" height="125" rx="14" fill="#cfe2ff"/><text x="853" y="34" font-size="14" fill="#315eaa">04 / FIRST DRAFT</text><text x="853" y="72" font-size="26" fill="#112747" font-weight="700">可审阅的初稿</text><text x="853" y="101" font-size="16" fill="#315580">继续核验 · 修改 · 完善</text>
-</g><text x="57" y="487" font-size="14" fill="#8ca6c9">流程示意 / WORKBUDDY · CODEX · CLAUDE DESKTOP</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-label="PaperKit · 从研究材料到论文初稿"><title>PaperKit · 从研究材料到论文初稿</title><g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<defs>
+<linearGradient id="sky" x2="1" y2="0.7"><stop stop-color="#061632"/><stop offset=".55" stop-color="#0a2b60"/><stop offset="1" stop-color="#1654a8"/></linearGradient>
+<linearGradient id="card" x2=".9" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#d5e5ff"/></linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#99d9ff" opacity=".15"/></pattern>
+<clipPath id="edge"><rect width="1200" height="450" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="450" fill="url(#sky)"/><path fill="url(#grid)" d="M616 0h584v450H616z"/>
+<g stroke="#60d9ff" opacity=".27" fill="none"><path d="M415 465 Q705 450 868 293 T1270 75"/><path d="M415 468 Q705 440 868 288 T1270 84"/><path d="M415 471 Q705 430 868 283 T1270 93"/><path d="M415 474 Q705 420 868 278 T1270 102"/><path d="M415 477 Q705 410 868 273 T1270 111"/><path d="M415 480 Q705 400 868 268 T1270 120"/><path d="M415 483 Q705 390 868 263 T1270 129"/><path d="M415 486 Q705 380 868 258 T1270 138"/><path d="M415 489 Q705 370 868 253 T1270 147"/><path d="M415 492 Q705 360 868 248 T1270 156"/><path d="M415 495 Q705 350 868 243 T1270 165"/><path d="M415 498 Q705 340 868 238 T1270 174"/><path d="M415 501 Q705 330 868 233 T1270 183"/><path d="M415 504 Q705 320 868 228 T1270 192"/><path d="M415 507 Q705 310 868 223 T1270 201"/><path d="M415 510 Q705 300 868 218 T1270 210"/><path d="M415 513 Q705 290 868 213 T1270 219"/><path d="M415 516 Q705 280 868 208 T1270 228"/><path d="M415 519 Q705 270 868 203 T1270 237"/><path d="M415 522 Q705 260 868 198 T1270 246"/><path d="M415 525 Q705 250 868 193 T1270 255"/></g>
+<g transform="translate(66 63)">
+<rect width="76" height="76" fill="#fff" rx="17"/><path d="M19 13h26l13 14v24L19 63z" fill="#103771"/><path d="M45 13v14h13" fill="#8abbff"/>
+<path d="M23 62l9-22 26-11-6 23-29 10" fill="#f4b649"/><path d="M23 62l18-16" stroke="#11274b" stroke-width="3"/><circle cx="41" cy="46" r="4" fill="#11274b"/>
+<text x="98" y="66" font-size="88" font-weight="700" letter-spacing="-4" fill="#fff">PaperKit</text>
+<text y="166" fill="white" font-weight="700" font-size="48">从研究材料到论文初稿</text>
+<text y="223" fill="#c5defd" font-size="28">和 AI 理清主线，逐图讨论，整稿审阅。</text>
+<rect y="282" width="40" height="4" rx="2" fill="#f8be5c"/><text x="56" y="292" fill="#e1f4ff" font-size="22" font-weight="600">WorkBuddy　·　Codex　·　Claude Desktop</text>
+</g>
+<g transform="translate(766 38) rotate(7 155 180)">
+<rect x="30" y="17" width="314" height="364" rx="10" fill="#051e4b" opacity=".45"/>
+<rect x="21" y="7" width="314" height="364" rx="10" fill="#82b9ff"/><rect x="10" y="4" width="314" height="364" rx="10" fill="#bbd5fb"/>
+<rect width="314" height="364" rx="10" fill="url(#card)"/>
+<path d="M29 31h252" stroke="#7f9fca"/><path d="M30 31h60" stroke="#1363dc" stroke-width="5"/>
+<text x="29" y="70" font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#0e2850">Research Article</text>
+<path d="M30 90h111m8 0h44M30 119h255M30 131h244M30 143h252M30 155h200" fill="none" stroke="#aec3dc" stroke-width="5"/>
+<g transform="translate(32 199)" stroke="#bccada" stroke-width="4"><path d="M0 0h119"/><path d="M0 10h125"/><path d="M0 20h110"/><path d="M0 30h123"/><path d="M0 40h82"/><path d="M0 60h122"/><path d="M0 70h110"/><path d="M0 80h124"/><path d="M0 90h96"/><path d="M0 100h116"/></g><g transform="translate(171 199)" stroke="#bccada" stroke-width="4"><path d="M0 0h119"/><path d="M0 10h125"/><path d="M0 20h110"/><path d="M0 30h123"/><path d="M0 40h82"/><path d="M0 60h122"/><path d="M0 70h110"/><path d="M0 80h124"/><path d="M0 90h96"/><path d="M0 100h116"/></g><path d="M30 325h255" stroke="#88a4ca"/><text x="260" y="348" fill="#516c94" font-size="14">01</text>
+</g>
+<g transform="translate(648 185) rotate(-5 155 100)">
+<rect x="3" y="11" width="312" height="194" rx="14" fill="#001530" opacity=".2"/><rect width="312" height="194" rx="14" fill="white"/>
+<text x="24" y="31" font-size="15" letter-spacing="2" font-weight="700" fill="#234975">FIG. 01</text><circle cx="240" cy="25" r="5" fill="#1d63dc"/><circle cx="269" cy="25" r="5" fill="#ea8d2a"/>
+<path d="M31 60H283M31 94H283M31 128H283M31 162H283" stroke="#d8e3ef"/>
+<path d="M31 48V162H283" fill="none" stroke="#6e89ab" stroke-width="2"/>
+<path d="M32 158L77 129 116 113 155 86 192 82 238 52 281 64V161H32Z" fill="#eaf4ff"/>
+<path d="M32 158L77 129 116 113 155 86 192 82 238 52 281 64" fill="none" stroke="#1d63dc" stroke-width="5" stroke-linejoin="round"/>
+<path d="M32 158L77 143 116 125 155 121 192 110 238 86 281 83" fill="none" stroke="#ea8d2a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="238" cy="52" r="7" fill="white" stroke="#1d63dc" stroke-width="4"/></g>
+<g transform="translate(1036 273)"><circle r="44" fill="#082652"/><circle r="35" fill="#47e2cc"/><path d="M-16 0l11 12 22-25" fill="none" stroke="#073b57" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g></svg>
