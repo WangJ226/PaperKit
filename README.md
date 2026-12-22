@@ -1,12 +1,12 @@
 ![PaperKit · 从研究材料到论文初稿](banner.svg)
 
-<p align="center"><strong><a href="https://github.com/WangJ226/PaperKit/releases/download/v0.3.68/PaperKit-Setup.exe">下载 0.3.68</a></strong>　 <a href="GETTING_STARTED.md">使用说明</a>　 <a href="STAGES.md">阶段详解</a>　 <a href="FAQ.md">常见问题</a></p>
+<p align="center"><strong><a href="https://github.com/WangJ226/PaperKit/releases/latest/download/PaperKit-Setup.exe">下载最新版 EXE</a></strong>　 <a href="GETTING_STARTED.md">使用说明</a>　 <a href="STAGES.md">阶段详解</a>　 <a href="FAQ.md">常见问题</a></p>
 
 **试验做完了，结果部分第一段怎么写？**
 
 PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文和你的研究材料放进同一套写作流程。你和自己的 AI 助手讨论每个关键判断，再把确认过的主线、图表和引用写进一份能继续修改的 Word 初稿。
 
-<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/tag/v0.3.69">体验 0.3.69 候选版</a>　·　<a href="GETTING_STARTED.md#revision">手里已有精修稿？从这里接着改 →</a></p>
+<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/tag/v0.3.69">0.3.69 更新说明</a>　·　<a href="GETTING_STARTED.md#revision">手里已有精修稿？从这里接着改 →</a></p>
 
 ## 这张图，最值得写哪一句？
 
@@ -46,7 +46,7 @@ PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文�
 
 ## 第一次打开，跟着这三步走
 
-1. **安装和激活。** 下载 [PaperKit-Setup.exe](https://github.com/WangJ226/PaperKit/releases/download/v0.3.68/PaperKit-Setup.exe)，[核对 SHA-256](https://github.com/WangJ226/PaperKit/releases/download/v0.3.68/PaperKit-Setup.exe.sha256.txt) 后安装。可先点“查看示例成果”，看看合成示例 Word。
+1. **安装和激活。** 下载 [PaperKit-Setup.exe](https://github.com/WangJ226/PaperKit/releases/latest/download/PaperKit-Setup.exe)，[核对 SHA-256](https://github.com/WangJ226/PaperKit/releases/latest/download/PaperKit-Setup.exe.sha256.txt) 后安装。可先点“查看示例成果”，看看合成示例 Word。
 2. **打开项目副本。** 选好初稿语言，点击“开始本阶段”或“继续 AI 写作”，选择 WorkBuddy、Codex 或 Claude Desktop。首次配置后重启对应的 AI 客户端。
 3. **把提示词发到项目会话。** 点“只复制提示词”，粘贴并发送。请 AI 调用 `project_status`，核对项目和阶段，再告诉你它准备先看什么。
 
@@ -62,7 +62,7 @@ PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文�
 
 假设总剪力从 100 kN 降到 80 kN，墙肢承担的剪力从 40 kN 降到 36 kN。**墙肢剪力下降了，占比却从 40% 升到 45%。** 一句看似顺畅的改写，可能把结论写反。
 
-在 **0.3.69 候选版** 中，你可以交给 AI 三份 Word 和上次的纠错记录。用 PaperKit 定位改回旧说法的段落，再对照原表决定保留哪一句。[复制一段接续提示词 →](GETTING_STARTED.md#revision)
+在 **0.3.69** 中，你可以交给 AI 三份 Word 和上次的纠错记录。用 PaperKit 定位改回旧说法的段落，再对照原表决定保留哪一句。[复制一段接续提示词 →](GETTING_STARTED.md#revision)
 
 ## 已有英文稿，可以直接精修吗？
 
@@ -78,7 +78,7 @@ PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文�
 
 - **系统**　Windows 10 / 11 x64，运行环境随包提供。原生 Word 验收需要兼容的 Microsoft Word。当前安装包未做 Authenticode 签名，请核对来源与同版校验值。
 - **材料**　项目和阶段成果保存在本机。授权服务处理账号和设备权益。交给 AI 的内容按所选平台的数据政策处理，请先确认可分享范围。
-- **版本**　0.3.68 内置 Kit 0.37.0-rc.3 和八套技能资源。对话与模型由自己的 AI 账户提供。此仓库提供公开说明与安装包，应用源码由开发者私有维护。
+- **版本**　0.3.69 内置 Kit 0.40.0-rc.2 和八套 1.6.0-rc.2 技能资源。对话与模型由自己的 AI 账户提供。此仓库提供公开说明与安装包，应用源码由开发者私有维护。
 
 [版本记录](CHANGELOG.md)　·　[下载与校验](https://github.com/WangJ226/PaperKit/releases/latest)　·　[提交脱敏反馈](https://github.com/WangJ226/PaperKit/issues)
 

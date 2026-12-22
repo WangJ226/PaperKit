@@ -8,7 +8,7 @@
 
 ## 已有精修稿，从当前版本接着改
 
-[下载 0.3.69 候选版](https://github.com/WangJ226/PaperKit/releases/tag/v0.3.69) · [核对 SHA-256](https://github.com/WangJ226/PaperKit/releases/download/v0.3.69/PaperKit-Setup.exe.sha256.txt)
+[下载最新版 EXE](https://github.com/WangJ226/PaperKit/releases/latest/download/PaperKit-Setup.exe) · [核对 SHA-256](https://github.com/WangJ226/PaperKit/releases/latest/download/PaperKit-Setup.exe.sha256.txt)
 
 1. 复制项目文件夹，保留原有运行记录。把底稿、上一版、本版和已有的批注分别标明。只有一份稿时先做单稿审读。
 2. 安装后重启 AI 助手，在项目副本中打开会话。确认 PaperKit 返回的产品版本为 0.3.69。遇到旧运行接续预览，先核对阶段、稿件和未完成的意见，再决定是否接续。
@@ -63,7 +63,7 @@ Get-FileHash -LiteralPath "安装包完整路径" -Algorithm SHA256
 
 下次打开原项目时，在原会话说“读取当前任务，先给我看已完成的成果和需要我决定的问题”。遇到选择题，可以直接选、用自己的话回答或暂缓。答复只记录本题的取舍。**每个阶段先看实际成果。** 在原会话请 AI 先预检、再展示成果。你同意送审后，AI 登记这一版文件。回工作台点击“批准本阶段”或“退回修改”。已批准的主范文会固定，请在 Stage 02 批准前确认选文。
 
-免费体验覆盖 Stage 00–03。完整权益覆盖 Stage 00–12。以下示例适用于 0.3.68 新建的运行。
+免费体验覆盖 Stage 00–03。完整权益覆盖 Stage 00–12。以下示例适用于 0.3.69 新建的运行。
 
 <a id="example"></a>
 
