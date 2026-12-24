@@ -6,7 +6,7 @@
 
 PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文和你的研究材料放进同一套写作流程。你和自己的 AI 助手讨论每个关键判断，再把确认过的主线、图表和引用写进一份能继续修改的 Word 初稿。
 
-<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/tag/v0.3.69">0.3.69 更新说明</a>　·　<a href="GETTING_STARTED.md#revision">手里已有精修稿？从这里接着改 →</a></p>
+<p align="center"><a href="https://github.com/WangJ226/PaperKit/releases/tag/v0.3.70">0.3.70 更新说明</a>　·　<a href="GETTING_STARTED.md#revision">手里已有精修稿？从这里接着改 →</a></p>
 
 ## 这张图，最值得写哪一句？
 
@@ -56,13 +56,19 @@ PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文�
 
 [查看激活、连接与批准截图 →](GETTING_STARTED.md)　·　[连接遇到问题 →](FAQ.md)
 
+## 图号对了，Word 里贴的也是这张图吗？
+
+**图 1 和图 2 都是滞回曲线，换稿时最容易贴错。** 在图表阶段保留可编辑的 PPT、Python 绘图脚本或可追溯的原件。交付时，把 Word 里的图号、图题和实际嵌图与确认过的导出图逐一核对。图片经过裁切或压缩时，再打开校样检查坐标和图例。
+
+[图源怎么准备？外置图库怎么用？ →](GETTING_STARTED.md#figures)
+
 ## 改到第三稿，第一稿纠正的问题又回来了？
 
 ![三版核对示例。底稿说墙肢剪力增大，上一版改成剪力占比提高，本版又写回剪力增大。](guide/revision.svg)
 
 假设总剪力从 100 kN 降到 80 kN，墙肢承担的剪力从 40 kN 降到 36 kN。**墙肢剪力下降了，占比却从 40% 升到 45%。** 一句看似顺畅的改写，可能把结论写反。
 
-在 **0.3.69** 中，你可以交给 AI 三份 Word 和上次的纠错记录。用 PaperKit 定位改回旧说法的段落，再对照原表决定保留哪一句。[复制一段接续提示词 →](GETTING_STARTED.md#revision)
+在 PaperKit 中，你可以交给 AI 三份 Word 和上次的纠错记录。用 PaperKit 定位改回旧说法的段落，再对照原表决定保留哪一句。[复制一段接续提示词 →](GETTING_STARTED.md#revision)
 
 ## 已有英文稿，可以直接精修吗？
 
@@ -78,7 +84,7 @@ PaperKit 是一款 Windows 论文工作台。它把科研写作经验、范文�
 
 - **系统**　Windows 10 / 11 x64，运行环境随包提供。原生 Word 验收需要兼容的 Microsoft Word。当前安装包未做 Authenticode 签名，请核对来源与同版校验值。
 - **材料**　项目和阶段成果保存在本机。授权服务处理账号和设备权益。交给 AI 的内容按所选平台的数据政策处理，请先确认可分享范围。
-- **版本**　0.3.69 内置 Kit 0.40.0-rc.2 和八套 1.6.0-rc.2 技能资源。对话与模型由自己的 AI 账户提供。此仓库提供公开说明与安装包，应用源码由开发者私有维护。
+- **版本**　0.3.70 内置 Kit 0.41.0-rc.1 和八套 1.7.0-rc.1 技能资源。对话与模型由自己的 AI 账户提供。此仓库提供公开说明与安装包，应用源码由开发者私有维护。
 
 [版本记录](CHANGELOG.md)　·　[下载与校验](https://github.com/WangJ226/PaperKit/releases/latest)　·　[提交脱敏反馈](https://github.com/WangJ226/PaperKit/issues)
 
