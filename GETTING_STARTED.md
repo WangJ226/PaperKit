@@ -167,6 +167,8 @@ Stage 02 登记全文和原页，Stage 06 审完样节和提纲。接下来写�
 
 > 请逐章列出文件版本和改动，用 PaperKit 的 thesis-review 先只读核对。每处改动给我原句、新句、段落位置和依据。等我确认清单，再把能准确定位的改句标在新的 Word 审阅副本里。请核对合稿对应段落、表格、公式和嵌图，先告诉我哪些地方还没同步，保留原件。
 
+手动使用 PowerShell 时，先在安装目录执行 `$cli = (Resolve-Path -LiteralPath '.\paperkit-cli.exe').Path`，再切换到稿件副本目录。此时用 `& $cli thesis-review --plan "plan.json"` 调用已安装的程序。其他命令同样以 `& $cli` 开头。
+
 让 AI 准备分章清单，逐章登记文件路径、SHA-256、原句、改句、位置和依据。AI 可用 `thesis-review --plan "plan.json"` 先核对，等你确认后加 `--output "审阅副本"` 写入新目录。默认紫色标出已登记且可定位的改句。纯删除、拆段和移段看对照记录。合稿与分章内容或对象有差异时，合稿标色会暂缓，先查看 `review.json` 中的 `joint_comparison`。合稿由作者或 AI 在项目里另行更新。
 
 <a id="english-polish"></a>
